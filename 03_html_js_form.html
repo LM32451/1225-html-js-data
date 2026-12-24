@@ -13,7 +13,7 @@
 </head>
 
 <body>
-
+    <!-- input -->
     <div class="container mt-3">
         <h2>小小計算</h2>
         <form id="myForm" action="./data.php" method="get">
@@ -35,10 +35,11 @@
             <button type="submit" class="btn btn-primary">Submit</button>
         </form>
     </div>
-
+<!-- input end -->
   
 <hr>
 
+<!-- output -->
 <div class="container mt-3">
   <h2>HTML TO JS Table</h2>
   <p>The .table-bordered class adds borders on all sides of the table and the cells:</p>            
@@ -62,6 +63,7 @@
     </tbody>
   </table>
 </div>
+<!-- output end-->
 
 
     <script>
@@ -70,7 +72,6 @@
           //1.bind
           const myForm = $('#myForm');
           console.log('myForm',myForm);
-
           const num1Column = $('#num1Column');
           const num2Column = $('#num2Column');
           const optColumn = $('#optColumn');
@@ -81,12 +82,14 @@
 
           // 1.1 抓到form
         myForm.submit(function(e){
+          // 禁止 原始功能 (form送出)
           e.preventDefault();
           console.log('submit ok');
           // find('class') 東西
           // this 原生 js element
           // $(this) jquery object
           // typeof type
+
 
           // string vs number
           let num1InputValue = $(this).find('.num1Input').val();
